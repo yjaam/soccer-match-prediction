@@ -274,18 +274,16 @@
         "Home_keeper_gk_save_pct",
         "Away_keeper_gk_shots_on_target_against",
         "Away_keeper_gk_goals_against",
-        "Away_keeper_gk_save_pct",
-        "home_xg",
-        "away_xg"
+        "Away_keeper_gk_save_pct"
       ],
       "pca_applied": false,
       "train_file": "/Users/yasharjam/Documents/Uni_Master/soccer-match-prediction/final_data/nn_input_match_stats_TRAIN.csv",
       "test_file": "/Users/yasharjam/Documents/Uni_Master/soccer-match-prediction/final_data/nn_input_match_stats_TEST.csv",
-      "rows_train_before": 20327,
+      "rows_train_before": 20394,
       "rows_test_before": 1756,
-      "rows_train_after": 20311,
+      "rows_train_after": 20378,
       "rows_test_after": 1756,
-      "feature_count": 28,
+      "feature_count": 26,
       "standardized": true
     },
     "league": {

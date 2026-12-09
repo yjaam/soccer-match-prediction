@@ -8598,5 +8598,595 @@
     "value": 10000000.0,
     "matched_name": "Djaoui Cissé",
     "score": 0.9166666269302368
+  },
+  "Igor Jesus": {
+    "value": 25000000.0,
+    "matched_name": "Igor Jesus",
+    "score": 1.0
+  },
+  "Alieu Fadera": {
+    "value": 4500000.0,
+    "matched_name": "Alieu Fadera",
+    "score": 1.0
+  },
+  "Z. Aboukhlal": {
+    "value": 6000000.0,
+    "matched_name": "Aboukhlal",
+    "score": 0.8571428656578064
+  },
+  "E. Guessand": {
+    "value": 25000000.0,
+    "matched_name": "Guessand",
+    "score": 0.8421052694320679
+  },
+  "Dani Olmo": {
+    "value": 60000000.0,
+    "matched_name": "Dani Olmo",
+    "score": 1.0
+  },
+  "Martim Neto": {
+    "value": 4000000.0,
+    "matched_name": "Martim Neto",
+    "score": 1.0
+  },
+  "Kike Barja": {
+    "value": 1500000.0,
+    "matched_name": "Kike Barja",
+    "score": 1.0
+  },
+  "Copete": {
+    "value": 5000000.0,
+    "matched_name": "Copete",
+    "score": 1.0
+  },
+  "N. Grandu": {
+    "value": null,
+    "matched_name": null,
+    "score": 0.0
+  },
+  "G. Rutter": {
+    "value": 30000000.0,
+    "matched_name": "Rutter",
+    "score": 0.800000011920929
+  },
+  "N. Elphege": {
+    "value": 4000000.0,
+    "matched_name": "Elphege",
+    "score": 0.8235294222831726
+  },
+  "Rodrigo Muniz": {
+    "value": 20000000.0,
+    "matched_name": "Rodrigo Muniz",
+    "score": 1.0
+  },
+  "I. Mbaye": {
+    "value": 30000000.0,
+    "matched_name": "Mbaye",
+    "score": 0.7692307829856873
+  },
+  "S. Mfuni": {
+    "value": null,
+    "matched_name": null,
+    "score": 0.0
+  },
+  "M. Sportiello": {
+    "value": 800000.0,
+    "matched_name": "Sportiello",
+    "score": 0.8695651888847351
+  },
+  "Rio Ngumoha": {
+    "value": 30000000.0,
+    "matched_name": "Rio Ngumoha",
+    "score": 1.0
+  },
+  "L. Lauberbach": {
+    "value": 1700000.0,
+    "matched_name": "Lauberbach",
+    "score": 0.8695651888847351
+  },
+  "Sandi Lovric": {
+    "value": 3500000.0,
+    "matched_name": "Sandi Lovrić",
+    "score": 0.9166666269302368
+  },
+  "E. Emegha": {
+    "value": 25000000.0,
+    "matched_name": "Emegha",
+    "score": 0.800000011920929
+  },
+  "J. Herrando": {
+    "value": 3500000.0,
+    "matched_name": "Herrando",
+    "score": 0.8421052694320679
+  },
+  "D. McNeil": {
+    "value": 18000000.0,
+    "matched_name": "McNeil",
+    "score": 0.800000011920929
+  },
+  "D. Murillo": {
+    "value": 50000000.0,
+    "matched_name": "Murillo",
+    "score": 0.8235294222831726
+  },
+  "Jacob Ramsey": {
+    "value": 35000000.0,
+    "matched_name": "Jacob Ramsey",
+    "score": 1.0
+  },
+  "H. Mkhitaryan": {
+    "value": 3000000.0,
+    "matched_name": "Mkhitaryan",
+    "score": 0.8695651888847351
+  },
+  "Marc Santos": {
+    "value": 125000.0,
+    "matched_name": "Marcelo Santos",
+    "score": 0.8799999952316284
+  },
+  "L. Williams-Barnett": {
+    "value": null,
+    "matched_name": null,
+    "score": 0.0
+  },
+  "K. Arrizabalaga": {
+    "value": 5000000.0,
+    "matched_name": "Arrizabalaga",
+    "score": 0.8888888359069824
+  },
+  "Aimar Oroz": {
+    "value": 7500000.0,
+    "matched_name": "Aimar Oroz",
+    "score": 1.0
+  },
+  "Rafael Obrador": {
+    "value": 5000000.0,
+    "matched_name": "Rafa Obrador",
+    "score": 0.9230769276618958
+  },
+  "Diogo Leite": {
+    "value": 12000000.0,
+    "matched_name": "Diogo Leite",
+    "score": 1.0
+  },
+  "M. Senesi": {
+    "value": 25000000.0,
+    "matched_name": "Senesi",
+    "score": 0.800000011920929
+  },
+  "S. Longstaff": {
+    "value": 15000000.0,
+    "matched_name": "Longstaff",
+    "score": 0.8571428656578064
+  },
+  "B. Henrichs": {
+    "value": 7000000.0,
+    "matched_name": "Henrichs",
+    "score": 0.8421052694320679
+  },
+  "Ruben Muller": {
+    "value": 50000.0,
+    "matched_name": "Koen Muller",
+    "score": 0.7826087474822998
+  },
+  "Sacha Boey": {
+    "value": 10000000.0,
+    "matched_name": "Sacha Boey",
+    "score": 1.0
+  },
+  "Nathan Tella": {
+    "value": 15000000.0,
+    "matched_name": "Nathan Tella",
+    "score": 1.0
+  },
+  "Chris Rigg": {
+    "value": 25000000.0,
+    "matched_name": "Chris Rigg",
+    "score": 1.0
+  },
+  "J. Zirkzee": {
+    "value": 20000000.0,
+    "matched_name": "Zirkzee",
+    "score": 0.8235294222831726
+  },
+  "N. Patterson": {
+    "value": 10000000.0,
+    "matched_name": "Patterson",
+    "score": 0.8571428656578064
+  },
+  "I. Provedel": {
+    "value": 3000000.0,
+    "matched_name": "Provedel",
+    "score": 0.8421052694320679
+  },
+  "Mario Gotze": {
+    "value": 3000000.0,
+    "matched_name": "Mario Götze",
+    "score": 0.9090908765792847
+  },
+  "Luca Jaquez": {
+    "value": 10000000.0,
+    "matched_name": "Luca Jaquez",
+    "score": 1.0
+  },
+  "M. Cho": {
+    "value": 15000000.0,
+    "matched_name": "Cho",
+    "score": 0.6666666269302368
+  },
+  "M. Del Blanco": {
+    "value": 5000000.0,
+    "matched_name": "Del Blanco",
+    "score": 0.8695651888847351
+  },
+  "Tom Baack": {
+    "value": 1800000.0,
+    "matched_name": "Tom Gaal",
+    "score": 0.7058823108673096
+  },
+  "S. Koumbassa": {
+    "value": 5000000.0,
+    "matched_name": "Koumbassa",
+    "score": 0.8571428656578064
+  },
+  "Harry Wilson": {
+    "value": 25000000.0,
+    "matched_name": "Harry Wilson",
+    "score": 1.0
+  },
+  "Izan Merino": {
+    "value": 500000.0,
+    "matched_name": "Sabin Merino",
+    "score": 0.7826087474822998
+  },
+  "S. Ricci": {
+    "value": 22000000.0,
+    "matched_name": "Ricci",
+    "score": 0.7692307829856873
+  },
+  "B. Pavard": {
+    "value": 12000000.0,
+    "matched_name": "Pavard",
+    "score": 0.800000011920929
+  },
+  "Sven Ulreich": {
+    "value": 500000.0,
+    "matched_name": "Sven Ulreich",
+    "score": 1.0
+  },
+  "J. Chavez": {
+    "value": 6000000.0,
+    "matched_name": "Chávez",
+    "score": 0.6666666269302368
+  },
+  "A. Rossing-Lelesiit": {
+    "value": 5000000.0,
+    "matched_name": "Røssing-Lelesiit",
+    "score": 0.8571428656578064
+  },
+  "C. Mawissa Elebi": {
+    "value": 15000000.0,
+    "matched_name": "Mawissa",
+    "score": 0.6086956262588501
+  },
+  "M. Berisha": {
+    "value": 5000000.0,
+    "matched_name": "Berisha",
+    "score": 0.8235294222831726
+  },
+  "A. Bella-Kotchap": {
+    "value": 7000000.0,
+    "matched_name": "Bella-Kotchap",
+    "score": 0.8965517282485962
+  },
+  "A. Jashari": {
+    "value": 25000000.0,
+    "matched_name": "Jashari",
+    "score": 0.8235294222831726
+  },
+  "C. Casadei": {
+    "value": 15000000.0,
+    "matched_name": "Casadei",
+    "score": 0.8235294222831726
+  },
+  "K. Belazzoug": {
+    "value": null,
+    "matched_name": null,
+    "score": 0.0
+  },
+  "Chris Wood": {
+    "value": 5000000.0,
+    "matched_name": "Chris Wood",
+    "score": 1.0
+  },
+  "Hugo Larsson": {
+    "value": 28000000.0,
+    "matched_name": "Hugo Larsson",
+    "score": 1.0
+  },
+  "F. Balogun": {
+    "value": 40000000.0,
+    "matched_name": "Balogun",
+    "score": 0.8235294222831726
+  },
+  "M. Kovacic": {
+    "value": 10000000.0,
+    "matched_name": "Kovacic",
+    "score": 0.8235294222831726
+  },
+  "A. Zerbin": {
+    "value": 2000000.0,
+    "matched_name": "Zerbin",
+    "score": 0.800000011920929
+  },
+  "Loic Bade": {
+    "value": 20000000.0,
+    "matched_name": "Loïc Badé",
+    "score": 0.7777777910232544
+  },
+  "L. Marianucci": {
+    "value": 7000000.0,
+    "matched_name": "Marianucci",
+    "score": 0.8695651888847351
+  },
+  "R. Mandengue": {
+    "value": 250000.0,
+    "matched_name": "Mandiangu",
+    "score": 0.6666666269302368
+  },
+  "Aaron Mayol": {
+    "value": null,
+    "matched_name": null,
+    "score": 0.0
+  },
+  "N. Fortini": {
+    "value": 10000000.0,
+    "matched_name": "Fortini",
+    "score": 0.8235294222831726
+  },
+  "M. Svoboda": {
+    "value": 900000.0,
+    "matched_name": "Svoboda",
+    "score": 0.8235294222831726
+  },
+  "Lukas Nmecha": {
+    "value": 10000000.0,
+    "matched_name": "Lukas Nmecha",
+    "score": 1.0
+  },
+  "C. Favasuli": {
+    "value": 200000.0,
+    "matched_name": "Favasuli",
+    "score": 0.8421052694320679
+  },
+  "H. Nicolussi Caviglia": {
+    "value": 6000000.0,
+    "matched_name": "Nicolussi Caviglia",
+    "score": 0.9230769276618958
+  },
+  "C. Kofane": {
+    "value": 40000000.0,
+    "matched_name": "Kofane",
+    "score": 0.800000011920929
+  },
+  "Sion Oppong": {
+    "value": null,
+    "matched_name": null,
+    "score": 0.0
+  },
+  "Tomas Bobcek": {
+    "value": 8000000.0,
+    "matched_name": "Tomas Bobcek",
+    "score": 1.0
+  },
+  "O. Mingueza": {
+    "value": 18000000.0,
+    "matched_name": "Mingueza",
+    "score": 0.8421052694320679
+  },
+  "Ali Dembele": {
+    "value": 300000.0,
+    "matched_name": "Ali Dembélé",
+    "score": 0.8181818127632141
+  },
+  "M. Vuskovic": {
+    "value": 60000000.0,
+    "matched_name": "Vuskovic",
+    "score": 0.8421052694320679
+  },
+  "L. Beraldo": {
+    "value": 22000000.0,
+    "matched_name": "Beraldo",
+    "score": 0.8235294222831726
+  },
+  "Jens Cajuste": {
+    "value": 8000000.0,
+    "matched_name": "Jens Cajuste",
+    "score": 1.0
+  },
+  "T. Dibling": {
+    "value": 17000000.0,
+    "matched_name": "Dibling",
+    "score": 0.8235294222831726
+  },
+  "Randy Nteka": {
+    "value": 1000000.0,
+    "matched_name": "Randy Nteka",
+    "score": 1.0
+  },
+  "Oier Zarraga": {
+    "value": 1500000.0,
+    "matched_name": "Oier Zarraga",
+    "score": 1.0
+  },
+  "B. Diakite": {
+    "value": 3000000.0,
+    "matched_name": "Diakite",
+    "score": 0.8235294222831726
+  },
+  "T. Noubissie": {
+    "value": null,
+    "matched_name": null,
+    "score": 0.0
+  },
+  "O. Hutchinson": {
+    "value": 30000000.0,
+    "matched_name": "Hutchinson",
+    "score": 0.8695651888847351
+  },
+  "N. Codjo-Evora": {
+    "value": null,
+    "matched_name": null,
+    "score": 0.0
+  },
+  "Ben Chilwell": {
+    "value": 10000000.0,
+    "matched_name": "Ben Chilwell",
+    "score": 1.0
+  },
+  "H. Dongopandji": {
+    "value": null,
+    "matched_name": null,
+    "score": 0.0
+  },
+  "Gaby Jean": {
+    "value": 1500000.0,
+    "matched_name": "Gaby Jean",
+    "score": 1.0
+  },
+  "M. Palestra": {
+    "value": 35000000.0,
+    "matched_name": "Palestra",
+    "score": 0.8421052694320679
+  },
+  "M. Schmetgens": {
+    "value": 700000.0,
+    "matched_name": "Schmetgens",
+    "score": 0.8695651888847351
+  },
+  "Kenny Tete": {
+    "value": 8000000.0,
+    "matched_name": "Kenny Tete",
+    "score": 1.0
+  },
+  "Mason Mount": {
+    "value": 25000000.0,
+    "matched_name": "Mason Mount",
+    "score": 1.0
+  },
+  "B. Norton-Cuffy": {
+    "value": 15000000.0,
+    "matched_name": "Norton-Cuffy",
+    "score": 0.8888888359069824
+  },
+  "Kevin": {
+    "value": 25000000.0,
+    "matched_name": "Kevin",
+    "score": 1.0
+  },
+  "Noel Futkeu": {
+    "value": 400000.0,
+    "matched_name": "Noel Futkeu",
+    "score": 1.0
+  },
+  "P. Struijk": {
+    "value": 22000000.0,
+    "matched_name": "Struijk",
+    "score": 0.8235294222831726
+  },
+  "John Stones": {
+    "value": 12000000.0,
+    "matched_name": "John Stones",
+    "score": 1.0
+  },
+  "Jorge Cuenca": {
+    "value": 8000000.0,
+    "matched_name": "Jorge Cuenca",
+    "score": 1.0
+  },
+  "Rocco Reitz": {
+    "value": 20000000.0,
+    "matched_name": "Rocco Reitz",
+    "score": 1.0
+  },
+  "Felix Gotze": {
+    "value": 400000.0,
+    "matched_name": "Felix Götze",
+    "score": 0.9090908765792847
+  },
+  "C. Lippmann": {
+    "value": null,
+    "matched_name": null,
+    "score": 0.0
+  },
+  "Gavi": {
+    "value": 30000000.0,
+    "matched_name": "Gavi",
+    "score": 1.0
+  },
+  "F. Tomori": {
+    "value": 17000000.0,
+    "matched_name": "Tomori",
+    "score": 0.800000011920929
+  },
+  "J. Mateta": {
+    "value": 30000000.0,
+    "matched_name": "Mateta",
+    "score": 0.800000011920929
+  },
+  "V. Grifo": {
+    "value": 4000000.0,
+    "matched_name": "Grifo",
+    "score": 0.7692307829856873
+  },
+  "P. Mazzocchi": {
+    "value": 1500000.0,
+    "matched_name": "Mazzocchi",
+    "score": 0.8571428656578064
+  },
+  "Hugo Perez": {
+    "value": 100000.0,
+    "matched_name": "Hugo Pérez",
+    "score": 0.8999999761581421
+  },
+  "M. Cissokho": {
+    "value": 600000.0,
+    "matched_name": "Cissokho",
+    "score": 0.8421052694320679
+  },
+  "J. Hinshelwood": {
+    "value": 28000000.0,
+    "matched_name": "Hinshelwood",
+    "score": 0.8799999952316284
+  },
+  "J. Ziolkowski": {
+    "value": 12000000.0,
+    "matched_name": "Jan Ziolkowski",
+    "score": 0.8888888359069824
+  },
+  "Eliezer Mayenda": {
+    "value": 16000000.0,
+    "matched_name": "Eliezer Mayenda",
+    "score": 1.0
+  },
+  "R. Konigsdorffer": {
+    "value": 5000000.0,
+    "matched_name": "Königsdörffer",
+    "score": 0.7586206793785095
+  },
+  "Mario Mitaj": {
+    "value": 6000000.0,
+    "matched_name": "Mario Mitaj",
+    "score": 1.0
+  },
+  "C. Baumgartner": {
+    "value": 40000000.0,
+    "matched_name": "Baumgartner",
+    "score": 0.8799999952316284
+  },
+  "M. De Ligt": {
+    "value": 75000.0,
+    "matched_name": "Max de Ligt",
+    "score": 0.761904776096344
   }
 }

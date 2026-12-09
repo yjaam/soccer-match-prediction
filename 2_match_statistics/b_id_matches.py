@@ -14,6 +14,7 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
+import argparse
 
 import pandas as pd
 
@@ -140,33 +141,85 @@ def prepare_xg_frame(path: Path) -> pd.DataFrame:
 	return xg
 
 
-def main() -> None:
-	if not INPUT_PATH.exists():
-		raise FileNotFoundError(f"Input file not found: {INPUT_PATH}")
+CANONICAL_FEATURE_MAP = {
+	"home_goals": "Home_goals",
+	"away_goals": "Away_goals",
+	"home_shots": "Home_shots",
+	"away_shots": "Away_shots",
+	"home_shots_on_target": "Home_shots_on_target",
+	"away_shots_on_target": "Away_shots_on_target",
+	"home_corners": "Home_corners",
+	"away_corners": "Away_corners",
+	"home_fouls": "Home_fouls",
+	"away_fouls": "Away_fouls",
+	"home_yellow_cards": "Home_cards_yellow",
+	"away_yellow_cards": "Away_cards_yellow",
+	"home_red_cards": "Home_cards_red",
+	"away_red_cards": "Away_cards_red",
+}
 
-	df = pd.read_csv(INPUT_PATH, low_memory=False)
+
+def main() -> None:
+	parser = argparse.ArgumentParser(description="Add game_id and xG columns to match-statistics data")
+	parser.add_argument("--input", type=Path, default=INPUT_PATH)
+	parser.add_argument("--output", type=Path, default=OUTPUT_PATH)
+	parser.add_argument("--unmatched", type=Path, default=UNMATCHED_PATH)
+	parser.add_argument("--xg", type=Path, default=XG_INPUT_PATH)
+	args = parser.parse_args()
+
+	input_path = args.input
+	output_path = args.output
+	unmatched_path = args.unmatched
+	xg_input_path = args.xg
+
+	if not input_path.exists():
+		raise FileNotFoundError(f"Input file not found: {input_path}")
+
+	df = pd.read_csv(input_path, low_memory=False)
 	required = {"match_id", "url", "home_team", "away_team"}
 	missing = sorted(required.difference(df.columns))
 	if missing:
-		raise KeyError(f"Missing required columns in {INPUT_PATH.name}: {missing}")
+		raise KeyError(f"Missing required columns in {input_path.name}: {missing}")
 
 	out = df.copy()
+	for lower_col, canon_col in CANONICAL_FEATURE_MAP.items():
+		if lower_col in out.columns:
+			if canon_col not in out.columns:
+				out[canon_col] = pd.to_numeric(out[lower_col], errors="coerce")
+			else:
+				out[canon_col] = pd.to_numeric(out[canon_col], errors="coerce").fillna(
+					pd.to_numeric(out[lower_col], errors="coerce")
+				)
+			out = out.drop(columns=[lower_col])
+
 	out["home_code"] = out["home_team"].map(resolve_team_code)
 	out["away_code"] = out["away_team"].map(resolve_team_code)
-	out["match_date"] = out["url"].apply(extract_date_from_url)
+	if "date" in out.columns:
+		out["match_date"] = pd.to_datetime(out["date"], errors="coerce")
+		out["match_date"] = out["match_date"].fillna(out["url"].apply(extract_date_from_url))
+	else:
+		out["match_date"] = out["url"].apply(extract_date_from_url)
 	out["game_id"] = out.apply(build_game_id, axis=1)
 
-	xg = prepare_xg_frame(XG_INPUT_PATH)
+	xg = prepare_xg_frame(xg_input_path)
 	out = out.merge(xg, on="game_id", how="left")
 
 	unmatched = out.loc[
 		out["game_id"].isna(),
 		["match_id", "url", "home_team", "away_team", "home_code", "away_code", "match_date"],
 	].copy()
-	unmatched.to_csv(UNMATCHED_PATH, index=False)
+	unmatched.to_csv(unmatched_path, index=False)
 
 	out = out.drop(columns=["home_code", "away_code", "match_date"])
-	out.to_csv(OUTPUT_PATH, index=False)
+	if "date" in out.columns:
+		out = out.drop(columns=["date"])
+
+	# Remove duplicate lower-case feature columns if they exist
+	for lower_col, canon_col in CANONICAL_FEATURE_MAP.items():
+		if lower_col in out.columns and canon_col in out.columns:
+			out = out.drop(columns=[lower_col])
+
+	out.to_csv(output_path, index=False)
 
 	total_rows = len(out)
 	matched_rows = int(out["game_id"].notna().sum())
@@ -174,12 +227,12 @@ def main() -> None:
 	xg_matched_rows = int(out["home_xg"].notna().sum() + out["away_xg"].notna().sum())
 	xg_cells_total = int(total_rows * 2)
 
-	print(f"Loaded: {total_rows} rows from {INPUT_PATH}")
+	print(f"Loaded: {total_rows} rows from {input_path}")
 	print(f"Matched game_id: {matched_rows}")
 	print(f"Unmatched rows: {unmatched_rows}")
 	print(f"xG coverage: {xg_matched_rows}/{xg_cells_total} home/away xG cells matched")
-	print(f"Saved fixed file to: {OUTPUT_PATH}")
-	print(f"Saved unmatched report to: {UNMATCHED_PATH}")
+	print(f"Saved fixed file to: {output_path}")
+	print(f"Saved unmatched report to: {unmatched_path}")
 
 
 if __name__ == "__main__":

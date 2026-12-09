@@ -6842,5 +6842,481 @@
   "26|Jordan Teze": {
     "matched_name": "Jordan Teze",
     "match_type": "exact_full_name"
+  },
+  "26|Igor Jesus": {
+    "matched_name": "Igor Jesus",
+    "match_type": "exact_full_name"
+  },
+  "26|E. Emegha": {
+    "matched_name": "Emanuel Emegha",
+    "match_type": "exact_last_name"
+  },
+  "26|L. Lauberbach": {
+    "matched_name": "Lion Lauberbach",
+    "match_type": "exact_last_name"
+  },
+  "26|Marc Santos": {
+    "matched_name": "Leicy Santos",
+    "match_type": "exact_last_name"
+  },
+  "26|H. Mkhitaryan": {
+    "matched_name": "Henrikh Mkhitaryan",
+    "match_type": "exact_last_name"
+  },
+  "26|Z. Aboukhlal": {
+    "matched_name": "Zakaria Aboukhlal",
+    "match_type": "exact_last_name"
+  },
+  "26|Diogo Leite": {
+    "matched_name": "Diogo Leite",
+    "match_type": "exact_full_name"
+  },
+  "26|N. Elphege": {
+    "matched_name": "Nesta Elphege",
+    "match_type": "exact_last_name"
+  },
+  "26|Martim Neto": {
+    "matched_name": "Martim Neto",
+    "match_type": "exact_full_name"
+  },
+  "26|Adam Aznou": {
+    "matched_name": "Adam Aznou",
+    "match_type": "exact_full_name"
+  },
+  "26|D. Murillo": {
+    "matched_name": "Murillo",
+    "match_type": "exact_last_name"
+  },
+  "26|S. Longstaff": {
+    "matched_name": "Sean Longstaff",
+    "match_type": "exact_last_name"
+  },
+  "26|S. Mfuni": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|I. Mbaye": {
+    "matched_name": "Mamadou Mbaye",
+    "match_type": "exact_last_name"
+  },
+  "26|Rio Ngumoha": {
+    "matched_name": "Rio Ngumoha",
+    "match_type": "exact_full_name"
+  },
+  "26|M. Senesi": {
+    "matched_name": "Marcos Senesi",
+    "match_type": "exact_last_name"
+  },
+  "26|L. Williams-Barnett": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|Rodrigo Muniz": {
+    "matched_name": "Rodrigo Muniz",
+    "match_type": "exact_full_name"
+  },
+  "26|Rafael Obrador": {
+    "matched_name": "Obrador",
+    "match_type": "exact_last_name"
+  },
+  "26|E. Guessand": {
+    "matched_name": "Evann Guessand",
+    "match_type": "exact_last_name"
+  },
+  "26|D. McNeil": {
+    "matched_name": "Dwight McNeil",
+    "match_type": "exact_last_name"
+  },
+  "26|G. Rutter": {
+    "matched_name": "Georginio Rutter",
+    "match_type": "exact_last_name"
+  },
+  "26|Jacob Ramsey": {
+    "matched_name": "Jacob Ramsey",
+    "match_type": "exact_full_name"
+  },
+  "26|K. Arrizabalaga": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|Dani Olmo": {
+    "matched_name": "Dani Olmo",
+    "match_type": "exact_full_name"
+  },
+  "26|Copete": {
+    "matched_name": "Copete",
+    "match_type": "exact_full_name"
+  },
+  "26|J. Herrando": {
+    "matched_name": "Herrando",
+    "match_type": "exact_last_name"
+  },
+  "26|Kike Barja": {
+    "matched_name": "Kike Barja",
+    "match_type": "exact_full_name"
+  },
+  "26|Aimar Oroz": {
+    "matched_name": "Aimar Oroz",
+    "match_type": "exact_full_name"
+  },
+  "26|Sandi Lovric": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|M. Sportiello": {
+    "matched_name": "Marco Sportiello",
+    "match_type": "exact_last_name"
+  },
+  "26|Alieu Fadera": {
+    "matched_name": "Alieu Fadera",
+    "match_type": "exact_full_name"
+  },
+  "26|N. Grandu": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|S. Koumbassa": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|Sion Oppong": {
+    "matched_name": "Kojo Peprah Oppong",
+    "match_type": "exact_last_name"
+  },
+  "26|L. Beraldo": {
+    "matched_name": "Lucas Beraldo",
+    "match_type": "exact_last_name"
+  },
+  "26|Sven Ulreich": {
+    "matched_name": "Sven Ulreich",
+    "match_type": "exact_full_name"
+  },
+  "26|Sacha Boey": {
+    "matched_name": "Sacha Boey",
+    "match_type": "exact_full_name"
+  },
+  "26|Tom Baack": {
+    "matched_name": "Tom Baack",
+    "match_type": "exact_full_name"
+  },
+  "26|Ruben Muller": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|J. Chavez": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|C. Mawissa Elebi": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|F. Balogun": {
+    "matched_name": "Folarin Balogun",
+    "match_type": "exact_last_name"
+  },
+  "26|M. Del Blanco": {
+    "matched_name": "Lautaro Blanco",
+    "match_type": "exact_last_name"
+  },
+  "26|T. Noubissie": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|R. Mandengue": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|L. Marianucci": {
+    "matched_name": "Luca Marianucci",
+    "match_type": "exact_last_name"
+  },
+  "26|C. Favasuli": {
+    "matched_name": "Costantino Favasuli",
+    "match_type": "exact_last_name"
+  },
+  "26|Ali Dembele": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|M. Berisha": {
+    "matched_name": "Mergim Berisha",
+    "match_type": "exact_last_name"
+  },
+  "26|A. Zerbin": {
+    "matched_name": "Alessio Zerbin",
+    "match_type": "exact_last_name"
+  },
+  "26|Tomas Bobcek": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|I. Provedel": {
+    "matched_name": "Ivan Provedel",
+    "match_type": "exact_last_name"
+  },
+  "26|B. Pavard": {
+    "matched_name": "Benjamin Pavard",
+    "match_type": "exact_last_name"
+  },
+  "26|S. Ricci": {
+    "matched_name": "Samuele Ricci",
+    "match_type": "exact_last_name"
+  },
+  "26|Randy Nteka": {
+    "matched_name": "Randy Nteka",
+    "match_type": "exact_full_name"
+  },
+  "26|O. Mingueza": {
+    "matched_name": "Mingueza",
+    "match_type": "exact_last_name"
+  },
+  "26|B. Henrichs": {
+    "matched_name": "Benjamin Henrichs",
+    "match_type": "exact_last_name"
+  },
+  "26|Loic Bade": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|Nathan Tella": {
+    "matched_name": "Nathan Tella",
+    "match_type": "exact_full_name"
+  },
+  "26|C. Kofane": {
+    "matched_name": "Christian Kofane",
+    "match_type": "exact_last_name"
+  },
+  "26|J. Zirkzee": {
+    "matched_name": "Joshua Zirkzee",
+    "match_type": "exact_last_name"
+  },
+  "26|Lukas Nmecha": {
+    "matched_name": "Lukas Nmecha",
+    "match_type": "exact_full_name"
+  },
+  "26|Harry Wilson": {
+    "matched_name": "Harry Wilson",
+    "match_type": "exact_full_name"
+  },
+  "26|Mario Gotze": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|B. Diakite": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|M. Cho": {
+    "matched_name": "Mohamed-Ali Cho",
+    "match_type": "exact_last_name"
+  },
+  "26|Chris Wood": {
+    "matched_name": "Chris Wood",
+    "match_type": "exact_full_name"
+  },
+  "26|M. Svoboda": {
+    "matched_name": "Michael Svoboda",
+    "match_type": "exact_last_name"
+  },
+  "26|M. Kovacic": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|M. Vuskovic": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|A. Rossing-Lelesiit": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|Oier Zarraga": {
+    "matched_name": "Oier Zarraga",
+    "match_type": "exact_full_name"
+  },
+  "26|A. Jashari": {
+    "matched_name": "Ardon Jashari",
+    "match_type": "exact_last_name"
+  },
+  "26|O. Hutchinson": {
+    "matched_name": "Omari Hutchinson",
+    "match_type": "exact_last_name"
+  },
+  "26|H. Nicolussi Caviglia": {
+    "matched_name": "Hans Nicolussi Caviglia",
+    "match_type": "exact_last_name"
+  },
+  "26|Chris Rigg": {
+    "matched_name": "Chris Rigg",
+    "match_type": "exact_full_name"
+  },
+  "26|T. Dibling": {
+    "matched_name": "Tyler Dibling",
+    "match_type": "exact_last_name"
+  },
+  "26|Hugo Larsson": {
+    "matched_name": "Hugo Larsson",
+    "match_type": "exact_full_name"
+  },
+  "26|Aaron Mayol": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|K. Belazzoug": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|Luca Jaquez": {
+    "matched_name": "Luca Jaquez",
+    "match_type": "exact_full_name"
+  },
+  "26|N. Fortini": {
+    "matched_name": "Niccolò Fortini",
+    "match_type": "exact_last_name"
+  },
+  "26|N. Patterson": {
+    "matched_name": "Anthony Patterson",
+    "match_type": "exact_last_name"
+  },
+  "26|C. Casadei": {
+    "matched_name": "Cesare Casadei",
+    "match_type": "exact_last_name"
+  },
+  "26|A. Bella-Kotchap": {
+    "matched_name": "Armel Bella-Kotchap",
+    "match_type": "exact_last_name"
+  },
+  "26|Izan Merino": {
+    "matched_name": "Izan Merino",
+    "match_type": "exact_full_name"
+  },
+  "26|Jens Cajuste": {
+    "matched_name": "Jens-Lys Cajuste",
+    "match_type": "exact_last_name"
+  },
+  "26|M. Cissokho": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|Gavi": {
+    "matched_name": "Gavi",
+    "match_type": "exact_full_name"
+  },
+  "26|Hugo Perez": {
+    "matched_name": "Miguel Perez",
+    "match_type": "exact_last_name"
+  },
+  "26|P. Mazzocchi": {
+    "matched_name": "Pasquale Mazzocchi",
+    "match_type": "exact_last_name"
+  },
+  "26|H. Dongopandji": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|Gaby Jean": {
+    "matched_name": "Gaby Jean",
+    "match_type": "exact_full_name"
+  },
+  "26|Rocco Reitz": {
+    "matched_name": "Rocco Reitz",
+    "match_type": "exact_full_name"
+  },
+  "26|C. Baumgartner": {
+    "matched_name": "Christoph Baumgartner",
+    "match_type": "exact_last_name"
+  },
+  "26|Felix Gotze": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|C. Lippmann": {
+    "matched_name": "Clemens Lippmann",
+    "match_type": "exact_last_name"
+  },
+  "26|Noel Futkeu": {
+    "matched_name": "Noel Futkeu",
+    "match_type": "exact_full_name"
+  },
+  "26|Jorge Cuenca": {
+    "matched_name": "Jorge Cuenca",
+    "match_type": "exact_full_name"
+  },
+  "26|Kenny Tete": {
+    "matched_name": "Kenny Tete",
+    "match_type": "exact_full_name"
+  },
+  "26|Kevin": {
+    "matched_name": "Kevin",
+    "match_type": "exact_full_name"
+  },
+  "26|M. Palestra": {
+    "matched_name": "Marco Palestra",
+    "match_type": "exact_last_name"
+  },
+  "26|M. Schmetgens": {
+    "matched_name": "Mick Schmetgens",
+    "match_type": "exact_last_name"
+  },
+  "26|P. Struijk": {
+    "matched_name": "Pascal Struijk",
+    "match_type": "exact_last_name"
+  },
+  "26|J. Hinshelwood": {
+    "matched_name": "Jack Hinshelwood",
+    "match_type": "exact_last_name"
+  },
+  "26|F. Tomori": {
+    "matched_name": "Fikayo Tomori",
+    "match_type": "exact_last_name"
+  },
+  "26|John Stones": {
+    "matched_name": "John Stones",
+    "match_type": "exact_full_name"
+  },
+  "26|N. Codjo-Evora": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|Ben Chilwell": {
+    "matched_name": "Ben Chilwell",
+    "match_type": "exact_full_name"
+  },
+  "26|J. Mateta": {
+    "matched_name": "Jean-Philippe Mateta",
+    "match_type": "exact_last_name"
+  },
+  "26|M. De Ligt": {
+    "matched_name": "Matthijs de Ligt",
+    "match_type": "exact_last_name"
+  },
+  "26|Mason Mount": {
+    "matched_name": "Mason Mount",
+    "match_type": "exact_full_name"
+  },
+  "26|Eliezer Mayenda": {
+    "matched_name": "Eliezer Mayenda",
+    "match_type": "exact_full_name"
+  },
+  "26|R. Konigsdorffer": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|V. Grifo": {
+    "matched_name": "Vincenzo Grifo",
+    "match_type": "exact_last_name"
+  },
+  "26|Mario Mitaj": {
+    "matched_name": "Mario Mitaj",
+    "match_type": "exact_full_name"
+  },
+  "26|J. Ziolkowski": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|B. Norton-Cuffy": {
+    "matched_name": "Brooke Norton-Cuffy",
+    "match_type": "exact_last_name"
   }
 }

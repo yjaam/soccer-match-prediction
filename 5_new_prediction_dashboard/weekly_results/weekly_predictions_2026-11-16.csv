@@ -43,6 +43,6 @@ game_id,league,home_team,away_team,predicted_home_goals,predicted_away_goals,pre
 20261122_RSA_RSO,La Liga,Racing Santander,Real Sociedad,1.34,1.27,0.07,0.285,0.382,0.333,DRAW,0.382,,,
 20261122_SAS_GEN,Serie A,Sassuolo,Genoa,1.45,1.16,0.29,0.344,0.383,0.273,DRAW,0.383,0,2,AWAY_WIN
 20261122_SVW_HSV,Bundesliga,Werder Bremen,Hamburger SV,1.41,1.14,0.27,0.329,0.383,0.288,DRAW,0.383,4,0,HOME_WIN
-20261123_BRE_EVE,Premier League,Brentford,Everton,1.45,1.14,0.32,0.356,0.381,0.263,DRAW,0.381,,,
-20261123_LEV_ELC,La Liga,Levante,Elche,1.46,1.11,0.34,0.357,0.38,0.263,DRAW,0.38,,,
-20261123_MON_FIO,Serie A,Monza,Fiorentina,1.22,1.31,-0.09,0.25,0.373,0.377,AWAY_WIN,0.377,,,
+20261123_BRE_EVE,Premier League,Brentford,Everton,1.45,1.14,0.32,0.356,0.381,0.263,DRAW,0.381,4,0,HOME_WIN
+20261123_LEV_ELC,La Liga,Levante,Elche,1.46,1.11,0.34,0.357,0.38,0.263,DRAW,0.38,1,1,DRAW
+20261123_MON_FIO,Serie A,Monza,Fiorentina,1.22,1.31,-0.09,0.25,0.373,0.377,AWAY_WIN,0.377,3,0,HOME_WIN
