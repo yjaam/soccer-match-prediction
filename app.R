@@ -74,9 +74,24 @@ message("LOGOS_DIR:      ", LOGOS_DIR)
 find_python <- function() {
   venv_py <- file.path(PROJECT_ROOT, ".venv", "bin", "python")
   if (file.exists(venv_py)) return(venv_py)
-  env_py <- Sys.getenv("PYTHON", unset = "")
-  if (nzchar(env_py)) return(env_py)
-  Sys.which("python3")[[1]]
+
+  for (var in c("PYTHON", "RETICULATE_PYTHON")) {
+    env_py <- Sys.getenv(var, unset = "")
+    if (nzchar(env_py) && file.exists(env_py)) return(env_py)
+  }
+
+  venv_env <- Sys.getenv("VIRTUAL_ENV", unset = "")
+  if (nzchar(venv_env)) {
+    cand <- file.path(venv_env, "bin", "python")
+    if (file.exists(cand)) return(cand)
+  }
+
+  for (bin in c("python", "python3")) {
+    path <- Sys.which(bin)[[1]]
+    if (nzchar(path)) return(path)
+  }
+
+  stop("No Python executable found.")
 }
 
 list_pipeline_scripts <- function() {
