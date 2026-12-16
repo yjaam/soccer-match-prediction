@@ -20,3 +20,14 @@ misc/*
 # Always track everything inside the prediction dashboard folder
 !5_new_prediction_dashboard/
 !5_new_prediction_dashboard/**
+
+# Historical training tables and labels required by j_data_for_model.py
+!final_data/
+!final_data/**
+!data/
+data/*
+!data/big5_matches_fixed.csv
+
+# Ignore legacy lstm_input_* files in final_data and generated nn_input_data
+final_data/lstm_input_*
+5_new_prediction_dashboard/nn_input_data/

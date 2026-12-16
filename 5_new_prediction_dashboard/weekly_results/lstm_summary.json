@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-09T21:46:09",
+  "run_date": "2026-12-16T13:54:56",
   "architecture": "per_module_mlp + lstm_fusion",
   "modules": [
     "lineup",
@@ -88,18 +88,5 @@
     "HOME_WIN": 1,
     "DRAW": 0,
     "AWAY_WIN": -1
-  },
-  "matchday_anchor": "2026-12-07",
-  "played": 1,
-  "league_resolution": {
-    "from_scraper": 0,
-    "from_history": 169,
-    "unresolved": 0
-  },
-  "output_files": {
-    "dated_weekly": "/Users/yasharjam/Documents/Uni_Master/soccer-match-prediction/5_new_prediction_dashboard/weekly_results/weekly_predictions_2026-12-07.csv",
-    "latest_weekly": "/Users/yasharjam/Documents/Uni_Master/soccer-match-prediction/5_new_prediction_dashboard/weekly_results/weekly_predictions_latest.csv",
-    "raw_predictions": "/Users/yasharjam/Documents/Uni_Master/soccer-match-prediction/5_new_prediction_dashboard/weekly_results/lstm_predictions.csv",
-    "model": "/Users/yasharjam/Documents/Uni_Master/soccer-match-prediction/5_new_prediction_dashboard/weekly_results/lstm_model.pt"
   }
 }
