@@ -37,7 +37,9 @@ PCA_VARIANCE_THRESHOLD = 0.95
 
 
 # Number of past side-specific matches used to compute pre-match means.
-K_PAST_MATCHES = 1
+K_PAST_MATCHES = 5
+
+
 
 # Minimum fraction of non-null cells required in EVERY training season for a
 # feature to be kept. Features that fail in even one season are dropped, so the
