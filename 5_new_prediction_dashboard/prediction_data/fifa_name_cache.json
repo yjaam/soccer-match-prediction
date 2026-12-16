@@ -7318,5 +7318,133 @@
   "26|B. Norton-Cuffy": {
     "matched_name": "Brooke Norton-Cuffy",
     "match_type": "exact_last_name"
+  },
+  "26|A. Stankovic": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|Senne Lynen": {
+    "matched_name": "Senne Lynen",
+    "match_type": "exact_full_name"
+  },
+  "26|Luiz Junior": {
+    "matched_name": "Samuel Iling-Junior",
+    "match_type": "exact_last_name"
+  },
+  "26|Marcos Fernandez": {
+    "matched_name": "Omir Fernandez",
+    "match_type": "exact_last_name"
+  },
+  "26|Aaron Martin": {
+    "matched_name": "Nealy Martin",
+    "match_type": "exact_last_name"
+  },
+  "26|F. Gonzalez": {
+    "matched_name": "Nico Gonzalez",
+    "match_type": "exact_last_name"
+  },
+  "26|Andre Almeida": {
+    "matched_name": "Élisa De Almeida",
+    "match_type": "exact_last_name"
+  },
+  "26|P. Almqvist": {
+    "matched_name": "Pontus Almqvist",
+    "match_type": "exact_last_name"
+  },
+  "26|M. Frigan": {
+    "matched_name": "Matija Frigan",
+    "match_type": "exact_last_name"
+  },
+  "26|A. Meyer": {
+    "matched_name": "Alexander Meyer",
+    "match_type": "exact_last_name"
+  },
+  "26|R. Zieler": {
+    "matched_name": "Ron-Robert Zieler",
+    "match_type": "exact_last_name"
+  },
+  "26|Ilyas Ansah": {
+    "matched_name": "Ilyas Ansah",
+    "match_type": "exact_full_name"
+  },
+  "26|D. Zeitler": {
+    "matched_name": "Deniz Zeitler",
+    "match_type": "exact_last_name"
+  },
+  "26|Nikola Moro": {
+    "matched_name": "Nikola Moro",
+    "match_type": "exact_full_name"
+  },
+  "26|Duvan Zapata": {
+    "matched_name": "Duván Zapata",
+    "match_type": "exact_last_name"
+  },
+  "26|Vakoun Bayo": {
+    "matched_name": "Mohamed Bayo",
+    "match_type": "exact_last_name"
+  },
+  "26|David Mella": {
+    "matched_name": "Mella",
+    "match_type": "exact_last_name"
+  },
+  "26|O. Gonzalez": {
+    "matched_name": "Nico Gonzalez",
+    "match_type": "exact_last_name"
+  },
+  "26|Juani": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|Rafa Rodriguez": {
+    "matched_name": "Izzy Rodriguez",
+    "match_type": "exact_last_name"
+  },
+  "26|Hugo Sotelo": {
+    "matched_name": "Hugo Sotelo",
+    "match_type": "exact_full_name"
+  },
+  "26|Dario Osorio": {
+    "matched_name": "Darío Osorio",
+    "match_type": "exact_last_name"
+  },
+  "26|W. Saliba": {
+    "matched_name": "William Saliba",
+    "match_type": "exact_last_name"
+  },
+  "26|Lukas Kubler": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|D. Zagadou": {
+    "matched_name": "Dan-Axel Zagadou",
+    "match_type": "exact_last_name"
+  },
+  "26|Hugo Burcio": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|Robin Hranac": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|D. Welbeck": {
+    "matched_name": "Danny Welbeck",
+    "match_type": "exact_last_name"
+  },
+  "26|T. Harwood-Bellis": {
+    "matched_name": "Taylor Harwood-Bellis",
+    "match_type": "exact_last_name"
+  },
+  "26|Theo Le Bris": {
+    "matched_name": "Théo Le Bris",
+    "match_type": "exact_last_name"
+  },
+  "26|I. Cossier": {
+    "matched_name": null,
+    "match_type": "missing"
+  },
+  "26|N. Tagliafico": {
+    "matched_name": "Nicolás Tagliafico",
+    "match_type": "exact_last_name"
   }
 }

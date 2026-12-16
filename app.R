@@ -28,6 +28,31 @@ library(jsonlite)
 library(htmltools)
 library(processx)
 
+###
+# Animated ASCII "data science" frames — cycles continuously while recomputing.
+ascii_frames <- c(
+"   ┌──────────────────────────────────────────────┐\n   │  ▁▂▃▅▆▇█▇▆▅▃▂▁  fitting model…               │\n   │  epochs ████████░░░░░░░░  loss ↓            │\n   └──────────────────────────────────────────────┘",
+"   ┌──────────────────────────────────────────────┐\n   │  ▁▂▃▅▆▇█▇▆▅▃▂▁  fitting model…               │\n   │  epochs ██████████░░░░░░  loss ↓↓           │\n   └──────────────────────────────────────────────┘",
+"   ┌──────────────────────────────────────────────┐\n   │  ▁▂▃▅▆▇█▇▆▅▃▂▁  fitting model…               │\n   │  epochs ████████████░░░░  loss ↓↓↓          │\n   └──────────────────────────────────────────────┘",
+"   ┌──────────────────────────────────────────────┐\n   │  ▁▂▃▅▆▇█▇▆▅▃▂▁  fitting model…               │\n   │  epochs ██████████████░░  loss ↓↓↓↓         │\n   └──────────────────────────────────────────────┘",
+"   ┌──────────────────────────────────────────────┐\n   │  ▁▂▃▅▆▇█▇▆▅▃▂▁  fitting model…               │\n   │  epochs ████████████████  loss ↓↓↓↓↓        │\n   └──────────────────────────────────────────────┘",
+"   ┌──────────────────────────────────────────────┐\n   │  ▁▂▃▅▆▇█▇▆▅▃▂▁  converging…                  │\n   │  epochs ████████████████  loss ✓            │\n   └──────────────────────────────────────────────┘",
+"   ┌──────────────────────────────────────────────┐\n   │  ⠋ ⠙ ⠹ ⠸ ⠼ ⠴ ⠦ ⠧ ⠇ ⠏  crunching numbers…   │\n   │  ░▒▓█▓▒░  gradient descent                 │\n   └──────────────────────────────────────────────┘",
+"   ┌──────────────────────────────────────────────┐\n   │  ⠏ ⠋ ⠙ ⠹ ⠸ ⠼ ⠴ ⠦ ⠧ ⠇  crunching numbers…   │\n   │  ░▒▓█▓▒░  gradient descent                 │\n   └──────────────────────────────────────────────┘",
+"   ┌──────────────────────────────────────────────┐\n   │  ⠇ ⠏ ⠋ ⠙ ⠹ ⠸ ⠼ ⠴ ⠦ ⠧  crunching numbers…   │\n   │  ░▒▓█▓▒░  gradient descent                 │\n   └──────────────────────────────────────────────┘",
+"   ┌──────────────────────────────────────────────┐\n   │  ⠧ ⠇ ⠏ ⠋ ⠙ ⠹ ⠸ ⠼ ⠴ ⠦  crunching numbers…   │\n   │  ░▒▓█▓▒░  gradient descent                 │\n   └──────────────────────────────────────────────┘",
+"   ┌──────────────────────────────────────────────┐\n   │  ⠦ ⠧ ⠇ ⠏ ⠋ ⠙ ⠹ ⠸ ⠼ ⠴  crunching numbers…   │\n   │  ░▒▓█▓▒░  gradient descent                 │\n   └──────────────────────────────────────────────┘",
+"   ┌──────────────────────────────────────────────┐\n   │  ⠴ ⠦ ⠧ ⠇ ⠏ ⠋ ⠙ ⠹ ⠸ ⠼  crunching numbers…   │\n   │  ░▒▓█▓▒░  gradient descent                 │\n   └──────────────────────────────────────────────┘"
+)
+
+ascii_frame <- function(tick = 0L) {
+  n <- length(ascii_frames)
+  i <- (as.integer(tick) %% n) + 1L
+  if (is.na(i) || i < 1L || i > n) i <- 1L
+  ascii_frames[[i]]
+}
+###
+
 
 # ============================================================================
 # PORTABLE PATH RESOLUTION
@@ -645,6 +670,61 @@ ui <- fluidPage(
         from { left: -40%; }
         to   { left: 100%; }
       }
+
+            /* ---- Fancy recomputing panel ---- */
+      .recompute-panel {
+        background: #ffffff;
+        border-radius: 12px;
+        padding: 22px 26px;
+        margin-bottom: 18px;
+        box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+        border-left: 5px solid var(--theme-primary, #1a237e);
+      }
+      .recompute-head {
+        display: flex; justify-content: space-between; align-items: baseline;
+        margin-bottom: 10px;
+      }
+      .recompute-title {
+        font-weight: 700; font-size: 16px;
+        color: var(--theme-primary, #1a237e);
+        letter-spacing: 0.2px;
+      }
+      .recompute-pct {
+        font-weight: 700; font-size: 16px;
+        color: var(--theme-secondary, #283593);
+        font-variant-numeric: tabular-nums;
+      }
+      .recompute-bar-outer {
+        height: 12px; border-radius: 6px;
+        background: #e2e8f0; overflow: hidden;
+        margin-bottom: 10px;
+      }
+      .recompute-bar-inner {
+        height: 100%; border-radius: 6px;
+        background: linear-gradient(90deg,
+                    var(--theme-primary, #1a237e) 0%,
+                    var(--theme-secondary, #283593) 100%);
+        background-size: 200% 100%;
+        animation: barShimmer 1.6s linear infinite;
+        transition: width 0.4s ease;
+      }
+      @keyframes barShimmer {
+        from { background-position: 200% 0; }
+        to   { background-position: 0 0; }
+      }
+      .recompute-step {
+        font-size: 13px; color: #475569; margin-bottom: 12px;
+      }
+      .recompute-ascii {
+        font-family: 'SF Mono', Menlo, Consolas, monospace;
+        font-size: 13px; line-height: 1.35;
+        color: var(--theme-primary, #1a237e);
+        background: #f8fafc;
+        border-radius: 8px;
+        padding: 12px 14px;
+        white-space: pre;
+        overflow-x: auto;
+      }
     "))
   ),
 
@@ -779,6 +859,11 @@ server <- function(input, output, session) {
 
   reload_trigger <- reactiveVal(0)
   refreshing <- reactiveVal(FALSE)
+  ascii_tick <- reactiveVal(0)
+  observe({
+    invalidateLater(250, session)
+    if (isTRUE(refreshing())) ascii_tick(isolate(ascii_tick()) + 1L)
+  })
   show_loading <- reactiveVal(FALSE)
 
   # ------------------------------------------------------------------
@@ -963,7 +1048,7 @@ server <- function(input, output, session) {
 
   observe({
     req(isTRUE(refreshing()), pipe$idx > 0)
-    invalidateLater(500, session)
+    invalidateLater(250, session)
     proc <- pipe_proc
     if (is.null(proc)) return()
     i <- isolate(pipe$idx)
@@ -1003,17 +1088,35 @@ server <- function(input, output, session) {
 
   output$pipeline_status <- renderUI({
     if (isTRUE(refreshing()) && pipe$idx > 0) {
-      return(div(class = "empty-banner", style = "background:#e8eaf6;border-left-color:#1a237e;",
-                 sprintf("Recomputing model: step %d of %d (%s)…",
-                         pipe$idx, length(pipe$scripts),
-                         basename(pipe$scripts[pipe$idx]))))
+      total <- length(pipe$scripts)
+      done  <- max(0, pipe$idx - 1)
+      pct   <- if (total > 0) round(100 * done / total) else 0
+      return(div(class = "recompute-panel",
+        div(class = "recompute-head",
+            tags$span(class = "recompute-title", "Recomputing model…"),
+            tags$span(class = "recompute-pct", sprintf("%d%%", pct))),
+        div(class = "recompute-bar-outer",
+            div(class = "recompute-bar-inner",
+                style = sprintf("width:%d%%;", pct))),
+        div(class = "recompute-step",
+            sprintf("Step %d of %d — %s",
+                    pipe$idx, total, basename(pipe$scripts[pipe$idx]))),
+        div(class = "recompute-ascii", HTML(ascii_frame(ascii_tick())))
+      ))
     }
     if (!is.null(pipe$error)) {
+      total <- length(isolate(pipe$scripts))
+      n_fail <- length(isolate(pipe$failures))
+      n_ok <- max(0, total - n_fail)
+      failed_names <- vapply(isolate(pipe$failures), function(x) {
+        sub(" .*$", "", x)
+      }, FUN.VALUE = character(1))
+      failed_names <- unique(failed_names)
+      msg <- sprintf("Ran %d/%d scripts successfully.", n_ok, total)
+      if (length(failed_names) > 0)
+        msg <- paste0(msg, " Not run: ", paste(failed_names, collapse = ", "), ".")
       return(div(class = "empty-banner",
-                 tags$strong(if (!is.null(pipe$finished_msg)) pipe$finished_msg else "Refresh failed."),
-                 if (!is.null(pipe$finished_msg))
-                   tags$p("Some data may be stale or incomplete; later steps were still attempted."),
-                 tags$pre(style = "white-space:pre-wrap;margin:8px 0 0;", pipe$error)))
+                 tags$strong(msg)))
     }
     if (!is.null(pipe$finished_msg)) {
       return(div(class = "empty-banner", style = "background:#e8f5e9;border-left-color:#2e7d32;",

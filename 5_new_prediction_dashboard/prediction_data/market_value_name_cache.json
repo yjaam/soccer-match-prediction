@@ -9188,5 +9188,160 @@
     "value": 75000.0,
     "matched_name": "Max de Ligt",
     "score": 0.761904776096344
+  },
+  "Luiz Junior": {
+    "value": 12000000.0,
+    "matched_name": "Luiz Júnior",
+    "score": 0.9090908765792847
+  },
+  "Ilyas Ansah": {
+    "value": 12000000.0,
+    "matched_name": "Ilyas Ansah",
+    "score": 1.0
+  },
+  "F. Gonzalez": {
+    "value": 2500000.0,
+    "matched_name": "Gonzalez",
+    "score": 0.8421052694320679
+  },
+  "A. Stankovic": {
+    "value": 1200000.0,
+    "matched_name": "Stankovic",
+    "score": 0.8571428656578064
+  },
+  "Theo Le Bris": {
+    "value": 5000000.0,
+    "matched_name": "Théo Le Bris",
+    "score": 0.9166666269302368
+  },
+  "Robin Hranac": {
+    "value": 10000000.0,
+    "matched_name": "Robin Hranac",
+    "score": 1.0
+  },
+  "T. Harwood-Bellis": {
+    "value": 20000000.0,
+    "matched_name": "Harwood-Bellis",
+    "score": 0.9032257795333862
+  },
+  "D. Welbeck": {
+    "value": 3000000.0,
+    "matched_name": "Welbeck",
+    "score": 0.8235294222831726
+  },
+  "D. Zeitler": {
+    "value": 4000000.0,
+    "matched_name": "Zeitler",
+    "score": 0.8235294222831726
+  },
+  "N. Tagliafico": {
+    "value": 4000000.0,
+    "matched_name": "Tagliafico",
+    "score": 0.8695651888847351
+  },
+  "P. Almqvist": {
+    "value": 1800000.0,
+    "matched_name": "Almqvist",
+    "score": 0.8421052694320679
+  },
+  "Andre Almeida": {
+    "value": 6000000.0,
+    "matched_name": "André Almeida",
+    "score": 0.9230769276618958
+  },
+  "O. Gonzalez": {
+    "value": 2500000.0,
+    "matched_name": "Gonzalez",
+    "score": 0.8421052694320679
+  },
+  "Rafa Rodriguez": {
+    "value": 1300000.0,
+    "matched_name": "Rafa Rodrigues",
+    "score": 0.9285714030265808
+  },
+  "Dario Osorio": {
+    "value": 15000000.0,
+    "matched_name": "Darío Osorio",
+    "score": 0.9166666269302368
+  },
+  "Nikola Moro": {
+    "value": 7000000.0,
+    "matched_name": "Nikola Moro",
+    "score": 1.0
+  },
+  "Lukas Kubler": {
+    "value": 1500000.0,
+    "matched_name": "Lukas Kübler",
+    "score": 0.9166666269302368
+  },
+  "Marcos Fernandez": {
+    "value": 800000.0,
+    "matched_name": "Marcos Fernández",
+    "score": 0.9375
+  },
+  "I. Cossier": {
+    "value": 200000.0,
+    "matched_name": "Cossier",
+    "score": 0.8235294222831726
+  },
+  "Hugo Sotelo": {
+    "value": 5000000.0,
+    "matched_name": "Hugo Sotelo",
+    "score": 1.0
+  },
+  "Juani": {
+    "value": 1000000.0,
+    "matched_name": "Juanmi",
+    "score": 0.9090908765792847
+  },
+  "Senne Lynen": {
+    "value": 8000000.0,
+    "matched_name": "Senne Lynen",
+    "score": 1.0
+  },
+  "Vakoun Bayo": {
+    "value": 2500000.0,
+    "matched_name": "Vakoun Bayo",
+    "score": 1.0
+  },
+  "R. Zieler": {
+    "value": 500000.0,
+    "matched_name": "Zieler",
+    "score": 0.800000011920929
+  },
+  "W. Saliba": {
+    "value": 100000000.0,
+    "matched_name": "Saliba",
+    "score": 0.800000011920929
+  },
+  "Duvan Zapata": {
+    "value": 2500000.0,
+    "matched_name": "Duván Zapata",
+    "score": 0.9166666269302368
+  },
+  "M. Frigan": {
+    "value": 7000000.0,
+    "matched_name": "Frigan",
+    "score": 0.800000011920929
+  },
+  "D. Zagadou": {
+    "value": 4000000.0,
+    "matched_name": "Zagadou",
+    "score": 0.8235294222831726
+  },
+  "Adrian Rodriguez": {
+    "value": 200000.0,
+    "matched_name": "Adrián Rodríguez",
+    "score": 0.875
+  },
+  "Aaron Martin": {
+    "value": 200000.0,
+    "matched_name": "Aaron Martin",
+    "score": 1.0
+  },
+  "A. Meyer": {
+    "value": 3000000.0,
+    "matched_name": "Meyer",
+    "score": 0.7692307829856873
   }
 }

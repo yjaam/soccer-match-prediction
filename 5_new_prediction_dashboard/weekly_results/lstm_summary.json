@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-16T13:54:56",
+  "run_date": "2026-12-16T15:36:11",
   "architecture": "per_module_mlp + lstm_fusion",
   "modules": [
     "lineup",
@@ -16,7 +16,7 @@
   "rows": {
     "fusion_train": 17462,
     "fusion_val": 3081,
-    "upcoming": 43
+    "upcoming": 47
   },
   "priors": {
     "train": [
@@ -28,65 +28,78 @@
   "decision_source": "classifier",
   "draw_disabled_in_classifier": false,
   "validation": {
-    "draw_margin": 0.4,
+    "draw_margin": 0.25,
     "rate_based": {
-      "accuracy": 0.4651087309315157,
-      "balanced_accuracy": 0.45361168377203603,
-      "macro_f1": 0.45082132094288935
+      "accuracy": 0.4910743265173645,
+      "balanced_accuracy": 0.45719234825671734,
+      "macro_f1": 0.45794794942588296
     },
     "classifier_prior_corrected": {
-      "accuracy": 0.4913988964621876,
-      "balanced_accuracy": 0.4669161590829925,
-      "macro_f1": 0.46017969762363853
+      "accuracy": 0.4875040571243103,
+      "balanced_accuracy": 0.4665414008091966,
+      "macro_f1": 0.4666714268048045
     },
     "best_blend": {
-      "accuracy": 0.4913988964621876,
-      "balanced_accuracy": 0.4669161590829925,
-      "macro_f1": 0.46017969762363853
+      "accuracy": 0.4875040571243103,
+      "balanced_accuracy": 0.4665414008091966,
+      "macro_f1": 0.4666714268048045
     },
     "blend_weight_clf": 1.0
   },
   "blend_sweep_top5": [
     {
       "weight_clf": 1.0,
-      "accuracy": 0.4913988964621876,
-      "balanced_accuracy": 0.4669161590829925,
-      "macro_f1": 0.46017969762363853,
-      "score": 0.4669161590829925
-    },
-    {
-      "weight_clf": 0.9,
-      "accuracy": 0.48717948717948717,
-      "balanced_accuracy": 0.4648577485470528,
-      "macro_f1": 0.4629713605471788,
-      "score": 0.4648577485470528
+      "accuracy": 0.4875040571243103,
+      "balanced_accuracy": 0.4665414008091966,
+      "macro_f1": 0.4666714268048045,
+      "score": 0.4665414008091966
     },
     {
       "weight_clf": 0.95,
-      "accuracy": 0.48490749756572543,
-      "balanced_accuracy": 0.4605685697332551,
-      "macro_f1": 0.4562371004261882,
-      "score": 0.4605685697332551
+      "accuracy": 0.48717948717948717,
+      "balanced_accuracy": 0.4641394667811964,
+      "macro_f1": 0.46439349214656095,
+      "score": 0.4641394667811964
     },
     {
-      "weight_clf": 0.8,
-      "accuracy": 0.4803635183382019,
-      "balanced_accuracy": 0.4602326349271273,
-      "macro_f1": 0.46157145701369134,
-      "score": 0.4602326349271273
+      "weight_clf": 0.9,
+      "accuracy": 0.48588120740019475,
+      "balanced_accuracy": 0.4616402836280397,
+      "macro_f1": 0.4621910796824526,
+      "score": 0.4616402836280397
     },
     {
-      "weight_clf": 0.85,
-      "accuracy": 0.4810126582278481,
-      "balanced_accuracy": 0.45932324371402283,
-      "macro_f1": 0.4594497877767763,
-      "score": 0.45932324371402283
+      "weight_clf": 0.7,
+      "accuracy": 0.48880233690360275,
+      "balanced_accuracy": 0.4605643468643199,
+      "macro_f1": 0.4614728386886025,
+      "score": 0.4605643468643199
+    },
+    {
+      "weight_clf": 0.75,
+      "accuracy": 0.4878286270691334,
+      "balanced_accuracy": 0.4604463183343251,
+      "macro_f1": 0.46129298951182535,
+      "score": 0.4604463183343251
     }
   ],
-  "best_epoch": 5,
+  "best_epoch": 11,
   "result_coding": {
     "HOME_WIN": 1,
     "DRAW": 0,
     "AWAY_WIN": -1
+  },
+  "matchday_anchor": "2026-12-14",
+  "played": 0,
+  "league_resolution": {
+    "from_scraper": 0,
+    "from_history": 169,
+    "unresolved": 0
+  },
+  "output_files": {
+    "dated_weekly": "/Users/yasharjam/Documents/Uni_Master/soccer-match-prediction/5_new_prediction_dashboard/weekly_results/weekly_predictions_2026-12-14.csv",
+    "latest_weekly": "/Users/yasharjam/Documents/Uni_Master/soccer-match-prediction/5_new_prediction_dashboard/weekly_results/weekly_predictions_latest.csv",
+    "raw_predictions": "/Users/yasharjam/Documents/Uni_Master/soccer-match-prediction/5_new_prediction_dashboard/weekly_results/lstm_predictions.csv",
+    "model": "/Users/yasharjam/Documents/Uni_Master/soccer-match-prediction/5_new_prediction_dashboard/weekly_results/lstm_model.pt"
   }
 }

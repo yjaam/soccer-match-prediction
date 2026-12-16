@@ -16,6 +16,7 @@ scraperfc_data/*
 transfermarkt_data/*
 !transfermarkt_data/.gitkeep
 misc/*
+!misc/logos
 
 # Always track everything inside the prediction dashboard folder
 !5_new_prediction_dashboard/
