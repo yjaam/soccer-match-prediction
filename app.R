@@ -27,7 +27,7 @@ library(shinyjs)
 library(jsonlite)
 library(htmltools)
 library(processx)
-
+library(reticulate)
 
 # ============================================================================
 # PORTABLE PATH RESOLUTION
@@ -72,26 +72,17 @@ message("LOGOS_DIR:      ", LOGOS_DIR)
 # ============================================================================
 
 find_python <- function() {
-  venv_py <- file.path(PROJECT_ROOT, ".venv", "bin", "python")
-  if (file.exists(venv_py)) return(venv_py)
-
-  for (var in c("PYTHON", "RETICULATE_PYTHON")) {
-    env_py <- Sys.getenv(var, unset = "")
-    if (nzchar(env_py) && file.exists(env_py)) return(env_py)
-  }
-
-  venv_env <- Sys.getenv("VIRTUAL_ENV", unset = "")
-  if (nzchar(venv_env)) {
-    cand <- file.path(venv_env, "bin", "python")
-    if (file.exists(cand)) return(cand)
-  }
-
-  for (bin in c("python", "python3")) {
-    path <- Sys.which(bin)[[1]]
-    if (nzchar(path)) return(path)
-  }
-
-  stop("No Python executable found.")
+  candidates <- c(
+    file.path(PROJECT_ROOT, ".venv", "bin", "python"),
+    Sys.getenv("RETICULATE_PYTHON", unset = ""),
+    Sys.getenv("PYTHON", unset = ""),
+    Sys.which("python")[[1]],
+    Sys.which("python3")[[1]],
+    Sys.glob("/opt/python/*/bin/python")
+  )
+  candidates <- candidates[nzchar(candidates) & file.exists(candidates)]
+  if (length(candidates) == 0) stop("No Python executable found.")
+  candidates[1]
 }
 
 list_pipeline_scripts <- function() {
