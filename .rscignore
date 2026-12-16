@@ -1,1 +1,4 @@
-scraperfc_data/**/*json*/
+scraperfc_data/matches_json_fotmob
+scraperfc_data/matches_json
+scraperfc_data/matches_json_soccerdata
+scraperfc_data/lineups_json_test

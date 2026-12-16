@@ -27,7 +27,7 @@ library(shinyjs)
 library(jsonlite)
 library(htmltools)
 library(processx)
-library(reticulate)
+
 
 # ============================================================================
 # PORTABLE PATH RESOLUTION
