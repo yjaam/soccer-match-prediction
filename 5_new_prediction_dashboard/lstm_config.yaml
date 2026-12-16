@@ -7,6 +7,17 @@ modules:
   - season
   - matchup
 
+# Flat keys below are the settings currently read by k_train_lstm.py.
+# The grouped `training` section below is legacy config and is not mapped by
+# that trainer, so keep runtime controls here explicit.
+module_epochs: 50
+module_patience: 8
+module_batch_size: 1024
+module_val_ratio: 0.1
+lstm_epochs: 50
+lstm_patience: 8
+lstm_batch_size: 1024
+
 feature_selection:
   use_xgb_selected_features: true
   selected_features_path: "../misc/xgboost_selected_features.json"
@@ -56,11 +67,11 @@ pcsinit:
   pcsinit_variance: 0.95          # variance kept by the principal-component layer
   pcsinit_frozen_epochs: 10       # layer frozen for these epochs, then fine-tuned
   pcsinit_activation: false       # true = PCsInit-Act (ReLU after the PC layer)
-  pcsinit_subset_fraction: 1.0    # < 1.0 = PCsInit-Sub (PCA on a row subset)
+  pcsinit_subset_fraction: 0.5    # reduce repeated PCA initialization cost on larger modules
 
 # Fusion goal rates: convex blend of module rates trained on out-of-fold predictions.
 fusion:
-  fusion_oof_folds: 5             # <= 1 falls back to in-sample module predictions
+  fusion_oof_folds: 2             # retain OOF fusion while limiting repeated module fits
   blend_temperature: 1.0          # large = start from the uniform average
   blend_shrinkage: 1.0            # pull toward the uniform average
   blend_lr: 0.005

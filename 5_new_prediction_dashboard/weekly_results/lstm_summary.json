@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-16T15:36:11",
+  "run_date": "2026-12-16T16:07:54",
   "architecture": "per_module_mlp + lstm_fusion",
   "modules": [
     "lineup",
@@ -28,78 +28,65 @@
   "decision_source": "classifier",
   "draw_disabled_in_classifier": false,
   "validation": {
-    "draw_margin": 0.25,
+    "draw_margin": 0.08,
     "rate_based": {
-      "accuracy": 0.4910743265173645,
-      "balanced_accuracy": 0.45719234825671734,
-      "macro_f1": 0.45794794942588296
+      "accuracy": 0.5102239532619279,
+      "balanced_accuracy": 0.4487006234749103,
+      "macro_f1": 0.41984012614712246
     },
     "classifier_prior_corrected": {
-      "accuracy": 0.4875040571243103,
-      "balanced_accuracy": 0.4665414008091966,
-      "macro_f1": 0.4666714268048045
+      "accuracy": 0.49691658552418044,
+      "balanced_accuracy": 0.46326009537198437,
+      "macro_f1": 0.45275059088994435
     },
     "best_blend": {
-      "accuracy": 0.4875040571243103,
-      "balanced_accuracy": 0.4665414008091966,
-      "macro_f1": 0.4666714268048045
+      "accuracy": 0.49691658552418044,
+      "balanced_accuracy": 0.46326009537198437,
+      "macro_f1": 0.45275059088994435
     },
     "blend_weight_clf": 1.0
   },
   "blend_sweep_top5": [
     {
       "weight_clf": 1.0,
-      "accuracy": 0.4875040571243103,
-      "balanced_accuracy": 0.4665414008091966,
-      "macro_f1": 0.4666714268048045,
-      "score": 0.4665414008091966
+      "accuracy": 0.49691658552418044,
+      "balanced_accuracy": 0.46326009537198437,
+      "macro_f1": 0.45275059088994435,
+      "score": 0.46326009537198437
     },
     {
       "weight_clf": 0.95,
-      "accuracy": 0.48717948717948717,
-      "balanced_accuracy": 0.4641394667811964,
-      "macro_f1": 0.46439349214656095,
-      "score": 0.4641394667811964
+      "accuracy": 0.49886400519311913,
+      "balanced_accuracy": 0.4615893596378006,
+      "macro_f1": 0.44879458342614553,
+      "score": 0.4615893596378006
     },
     {
       "weight_clf": 0.9,
-      "accuracy": 0.48588120740019475,
-      "balanced_accuracy": 0.4616402836280397,
-      "macro_f1": 0.4621910796824526,
-      "score": 0.4616402836280397
+      "accuracy": 0.49951314508276534,
+      "balanced_accuracy": 0.459326089060782,
+      "macro_f1": 0.4442304941828012,
+      "score": 0.459326089060782
+    },
+    {
+      "weight_clf": 0.55,
+      "accuracy": 0.5124959428756897,
+      "balanced_accuracy": 0.4590548666015488,
+      "macro_f1": 0.4353633540437089,
+      "score": 0.4590548666015488
     },
     {
       "weight_clf": 0.7,
-      "accuracy": 0.48880233690360275,
-      "balanced_accuracy": 0.4605643468643199,
-      "macro_f1": 0.4614728386886025,
-      "score": 0.4605643468643199
-    },
-    {
-      "weight_clf": 0.75,
-      "accuracy": 0.4878286270691334,
-      "balanced_accuracy": 0.4604463183343251,
-      "macro_f1": 0.46129298951182535,
-      "score": 0.4604463183343251
+      "accuracy": 0.5069782538136969,
+      "balanced_accuracy": 0.45813750414867727,
+      "macro_f1": 0.4374991503267845,
+      "score": 0.45813750414867727
     }
   ],
-  "best_epoch": 11,
+  "best_epoch": 8,
   "result_coding": {
     "HOME_WIN": 1,
     "DRAW": 0,
     "AWAY_WIN": -1
-  },
-  "matchday_anchor": "2026-12-14",
-  "played": 0,
-  "league_resolution": {
-    "from_scraper": 0,
-    "from_history": 169,
-    "unresolved": 0
-  },
-  "output_files": {
-    "dated_weekly": "/Users/yasharjam/Documents/Uni_Master/soccer-match-prediction/5_new_prediction_dashboard/weekly_results/weekly_predictions_2026-12-14.csv",
-    "latest_weekly": "/Users/yasharjam/Documents/Uni_Master/soccer-match-prediction/5_new_prediction_dashboard/weekly_results/weekly_predictions_latest.csv",
-    "raw_predictions": "/Users/yasharjam/Documents/Uni_Master/soccer-match-prediction/5_new_prediction_dashboard/weekly_results/lstm_predictions.csv",
-    "model": "/Users/yasharjam/Documents/Uni_Master/soccer-match-prediction/5_new_prediction_dashboard/weekly_results/lstm_model.pt"
   }
 }

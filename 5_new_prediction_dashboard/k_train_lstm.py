@@ -1082,11 +1082,20 @@ def sweep_blend_weights(clf_probs, rate_probs, y_true, weights, objective):
 # ============================================================================
 
 def resolve_device(spec):
+    mps_available = (
+        hasattr(torch.backends, "mps") and torch.backends.mps.is_available()
+    )
     if spec == "cpu":
         return torch.device("cpu")
     if spec == "cuda":
         return torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    return torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    if spec == "mps":
+        return torch.device("mps" if mps_available else "cpu")
+    if torch.cuda.is_available():
+        return torch.device("cuda")
+    if mps_available:
+        return torch.device("mps")
+    return torch.device("cpu")
 
 
 def train_dashboard():
